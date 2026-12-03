@@ -15,8 +15,8 @@ DOMAIN-SUFFIX,tripsy
 DOMAIN-KEYWORD,googleapis.com
 DOMAIN-KEYWORD,gemini.google.com
 DOMAIN-KEYWORD,claude
-DOMAIN-KEYWORD,chatgpt
-DOMAIN-KEYWORD,openai
+DOMAIN-SUFFIX,chatgpt.com
+DOMAIN-SUFFIX,openai.com
 DOMAIN-KEYWORD,facebook
 DOMAIN-KEYWORD,instagram
 DOMAIN-KEYWORD,flibusta.is
