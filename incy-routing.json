@@ -303,5 +303,10 @@
     "91.108.0.0/16"
   ],
   "BlockSites": [],
-  "BlockIp": []
+  "BlockIp": [],
+  "DomesticDNSType": "DoU",
+  "DomesticDNSIP": "77.88.8.8",
+  "DomesticDNSDomain": "",
+  "RemoteDNSType": "DoH",
+  "RemoteDNSDomain": "https://dns.controld.com/1y4j1b6g96e"
 }
