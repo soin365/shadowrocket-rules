@@ -261,7 +261,9 @@
     "domain:tg.dev",
     "domain:tx.me",
     "domain:usercontent.dev",
-    "keyword:nicegram"
+    "keyword:nicegram",
+    "full:download.maxmind.com",
+    "full:updates.maxmind.com"
   ],
   "ProxyIp": [
     "13.210.25.233/32",
